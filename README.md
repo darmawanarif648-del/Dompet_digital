@@ -44,21 +44,11 @@ Dilengkapi pencatatan suara Bahasa Indonesia (*Web Speech API*), kompresi & pemi
 
 ## Tampilan Aplikasi
 
-Saat ini repositori belum menyertakan file gambar screenshot. Bagian ini disiapkan agar Anda dapat menampilkan tangkapan layar aplikasi langsung di halaman utama GitHub.
-
-> **Rekomendasi Screenshot** — Simpan gambar pada folder `docs/screenshots/` (format `.png` atau `.webp`, lebar mobile sekitar `390–480px`), lalu aktifkan kembali blok tabel di bawah:
-> - `login.png` — Halaman login & register Bahasa Indonesia
-> - `dashboard.png` — Kartu saldo utama, tombol Suara & Foto Struk, serta ringkasan anggaran
-> - `modal-transaksi.png` — Form tambah/edit transaksi (termasuk pratinjau foto struk)
-> - `riwayat-filter.png` — Riwayat transaksi, filter bulan/kategori, dan tombol ekspor CSV
-
-<!--
-Aktifkan tabel ini setelah gambar ditambahkan ke docs/screenshots/
+Berikut tangkapan layar antarmuka *mobile-first* **Dompet Arif** menggunakan data seeder akun demo:
 
 | Login | Dashboard | Form Transaksi | Riwayat & Filter |
 | :---: | :---: | :---: | :---: |
 | ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Form Transaksi](docs/screenshots/modal-transaksi.png) | ![Riwayat](docs/screenshots/riwayat-filter.png) |
--->
 
 ---
 
@@ -572,9 +562,9 @@ php artisan view:cache
 - [x] Pemantauan anggaran bulanan per kategori dengan peringatan pemakaian `≥ 80%`
 - [x] Filter bulan & kategori, paginasi riwayat (10/halaman), pratinjau struk *lightbox*, dan ekspor CSV (UTF-8 BOM)
 - [x] Otorisasi ketat via `TransactionPolicy` & 38 test case PHPUnit di 10 file pengujian
+- [x] Tangkapan layar aplikasi di `docs/screenshots/` dan galeri **Tampilan Aplikasi** aktif di README
 
 ### Rencana Pengembangan
-- [ ] Tambahkan tangkapan layar asli aplikasi pada `docs/screenshots/` dan aktifkan tabel **Tampilan Aplikasi**
 - [ ] Pindahkan `RECEIPT_READER`, `GEMINI_API_KEY`, dan `VISION_API_KEY` ke `config/services.php` agar aman saat `config:cache`
 - [ ] Terjemahan Bahasa Indonesia penuh & styling konsisten pada halaman `/profile`, reset password, dan verifikasi email
 - [ ] **PWA (Progressive Web App)**: tambah `manifest.json` & *service worker* agar bisa dipasang (*Add to Home Screen*)
